@@ -1,0 +1,38 @@
+{
+  "alerts": {
+    "MSB5eqNLlybkt8LLIwRrtD0MAxw2": {},
+    "eguh0RViZUVlXafB5xmohcqa6Lr2": {},
+    "yx8QBCe3UuVx67lUaXdMdfPHPQa2": {}
+  },
+  "guardians": {
+    "MSB5eqNLlybkt8LLIwRrtD0MAxw2": {},
+    "eguh0RViZUVlXafB5xmohcqa6Lr2": {},
+    "yx8QBCe3UuVx67lUaXdMdfPHPQa2": {}
+  },
+  "safeZones": {
+    "MSB5eqNLlybkt8LLIwRrtD0MAxw2": {
+      "home": { "lat": 19.077, "lng": 72.876, "radius": 450 },
+      "gym": { "lat": 19.076, "lng": 72.877, "radius": 300 },
+      "mall": { "lat": 19.08, "lng": 72.88, "radius": 350 },
+      "office": { "lat": 19.079, "lng": 72.879, "radius": 300 },
+      "park": { "lat": 19.074, "lng": 72.874, "radius": 400 },
+      "school": { "lat": 19.073, "lng": 72.878, "radius": 250 }
+    },
+    "eguh0RViZUVlXafB5xmohcqa6Lr2": {
+      "home": { "lat": 19.076, "lng": 72.877, "radius": 500 },
+      "gym": { "lat": 19.077, "lng": 72.878, "radius": 300 },
+      "mall": { "lat": 19.079, "lng": 72.881, "radius": 350 },
+      "office": { "lat": 19.078, "lng": 72.882, "radius": 300 },
+      "park": { "lat": 19.074, "lng": 72.879, "radius": 400 },
+      "school": { "lat": 19.072, "lng": 72.875, "radius": 250 }
+    },
+    "yx8QBCe3UuVx67lUaXdMdfPHPQa2": {
+      "home": { "lat": 19.08, "lng": 72.88, "radius": 400 },
+      "gym": { "lat": 19.079, "lng": 72.881, "radius": 300 },
+      "mall": { "lat": 19.081, "lng": 72.882, "radius": 300 },
+      "office": { "lat": 19.082, "lng": 72.883, "radius": 300 },
+      "park": { "lat": 19.078, "lng": 72.879, "radius": 350 },
+      "school": { "lat": 19.075, "lng": 72.876, "radius": 250 }
+    }
+  }
+}
